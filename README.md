@@ -21,13 +21,15 @@
 
 ---
 
-### 🧠 About Me
-- 🎮 I’m currently learning **Game Development** using Unity & Blender.  
-- 🤝 I’m open to collaborating on **small indie or student projects**.  
-- 💬 I’m also exploring **C# and C++** for gameplay programming.  
-- 📫 Reach me at **jasbirsgh343@gmail.com**.  
-- 🌍 Currently building my **developer portfolio website**.
+### 👋 Hi, I'm Jasbir
 
+- 🎓 Master's student in **Artificial Intelligence and Cybersecurity** at the University of Klagenfurt, Austria
+- 🐍 I build projects in **Python** and I'm interested in **automation, scripting and AI**
+- ⚙️ Currently learning **Git workflows, Bash, REST APIs and CI/CD**
+- 🛡️ Also exploring **cybersecurity** and **AI**
+- 🎮 On the side, I make small games with **Unity and C#**
+- 🤝 Open to student projects and part-time work in **Villach / Carinthia**
+- 📫 Contact: **jasbirsgh576@gmail.com**
 ---
 
 ### 🌐 Connect with Me
