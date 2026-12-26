@@ -132,10 +132,11 @@ Chandigarh Group of Colleges, India
   <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jasbir012&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 </p>
 
+
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jasbir012&theme=tokyo-night&hide_border=true" alt="Contribution Activity"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Jasbir012&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&hide_border=true" alt="GitHub Activity Graph"/>
 </p>
 
 ---
