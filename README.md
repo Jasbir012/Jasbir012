@@ -1,104 +1,149 @@
-<h1 align="center">Hi 👋, I'm Jasbir</h1>
-<h3 align="center">Master's student in AI and Cybersecurity | Python, Machine Learning and Automation</h3>
 
----
+<h1 align="center">Hey, I'm Jasbir Singh 👋</h1>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=jasbir012&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
-  &nbsp;&nbsp;
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=jasbir012&theme=onedark&margin-w=10" alt="GitHub Trophies" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=AI+%26+Cybersecurity+Student;Python+Developer;Exploring+Machine+Learning;Building+One+Project+at+a+Time" alt="Typing animation" />
 </p>
 
----
-
-### 👋 Hi, I'm Jasbir
-
-- 🎓 Master's student in **Artificial Intelligence and Cybersecurity** at the University of Klagenfurt, Austria
-- 🐍 I build projects in **Python** and I'm interested in **automation and scripting**
-- ⚙️ Currently learning **Git workflows, Bash, REST APIs and CI/CD**
-- 🤖 Interested in **machine learning** and **AI**
-- 🛡️ Also exploring **cybersecurity**
-- 🎮 On the side, I make small games with **Unity and C#**
-- 🤝 Open to student projects and part-time work in **Villach / Carinthia**
-- 📫 Contact: **jasbirsgh576@gmail.com**
-
----
-
-### 🌐 Connect with Me
-<p align="left">
-  <a href="https://linkedin.com/in/jasbir-singh12" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<p align="center">
+  <a href="https://portfolio-owo.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&logo=firefoxbrowser&logoColor=58A6FF"/>
+  </a>
+  <a href="https://linkedin.com/in/jasbir-singh12">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="mailto:jasbirsgh576@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
-  <a href="https://github.com/jasbir012" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <a href="https://nightmare1n.itch.io/">
+    <img src="https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white"/>
   </a>
 </p>
 
 ---
 
-### 📂 Projects
+## 👨‍💻 About Me
 
-- **[Luna-AI](https://github.com/Jasbir012/Luna-AI-)** (Python): command-line chatbot
-- **[Expenses-Tracker](https://github.com/Jasbir012/Expenses-Tracker-)** (Python): tracks personal expenses
-- **[Task-Tracker](https://github.com/Jasbir012/Task-Tracker)**: turns daily goals into quests
-- **[FarmingRPG](https://github.com/Jasbir012/FarmingRPG)** (C#, Unity): small farming game
-- **[Portfolio-Website](https://github.com/Jasbir012/Portfolio-Website-)** (JavaScript): personal website
+I'm a Master's student in **Artificial Intelligence and Cybersecurity** at the University of Klagenfurt, currently living in Villach, Austria.
+
+I enjoy learning by building things. Most of my current projects are in Python, and I'm gradually moving towards machine learning, automation and cybersecurity.
+
+Before starting my Master's, I spent a lot of time experimenting with game development. That's something I still enjoy working on in my free time.
+
+```python
+class Jasbir:
+    def __init__(self):
+        self.location = "Austria"
+        self.education = "MSc AI & Cybersecurity"
+        self.languages = ["Python", "C++", "C#", "JavaScript"]
+        self.interests = ["AI", "Cybersecurity", "Game Dev"]
+        self.current_project = "30 Days of Python"
+
+    def current_goal(self):
+        return "Keep learning. Keep building."
+```
+
+I'm open to part-time tech roles, internships and collaborations.
 
 ---
 
-### ⚙️ Tech Stack
+## 🚀 What I'm Working On
 
-#### 🧠 Programming Languages
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40" />
+- Building one Python project every day.
+- Exploring data analysis and machine learning.
+- Learning cybersecurity fundamentals.
+- Improving my knowledge of Git, Bash, REST APIs and CI/CD.
+- Occasionally building games when I need a break from everything else.
+
+---
+
+## 🛠️ Languages & Technologies
+
+### Programming
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,cpp,cs,c,js&theme=dark"/>
 </p>
 
-#### 🎮 Game Engines
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/unity/unity-original.svg" alt="Unity" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/kenangundogan/fontisto/master/icons/svg/brand/unreal-engine.svg" alt="Unreal Engine" width="40" height="40" />
-  <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="Blender" width="40" height="40" />
+### Data Science & Machine Learning
+
+<p>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
 </p>
 
-#### 🌐 Web Technologies
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="TailwindCSS" width="40" height="40" />
+### Web Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind&theme=dark"/>
 </p>
 
-#### 🛠️ Tools & Platforms
+### Game Development
 
-<p align="left">
-  <img class="tool-icon" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40" height="40" />
-  <img class="tool-icon" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" width="40" height="40" />
-  <img class="tool-icon" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" width="40" height="40" />
-  <img class="tool-icon" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="Figma" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/itchdotio.svg" alt="Itch.io" width="40" height="40" />
+<p>
+  <img src="https://skillicons.dev/icons?i=unity,unreal,blender&theme=dark"/>
 </p>
 
-### 📊 GitHub Stats
+### Tools & Platforms
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,pycharm,vscode,sqlite,figma&theme=dark"/>
+</p>
+
+---
+
+## 📂 Featured Projects
+
+| Project | Description | Technology |
+| :--- | :--- | :--- |
+| **30 Days of Python** | Daily projects in data analysis, ML and automation | Python |
+| **Titanic EDA** | Exploring passenger data and survival patterns | Pandas, NumPy |
+| **Employee Data Preprocessing** | Cleaning data and building preprocessing pipelines | Scikit-learn |
+| [Luna AI](https://github.com/Jasbir012/Luna-AI-) | A command-line chatbot | Python |
+| [Expense Tracker](https://github.com/Jasbir012/Expenses-Tracker-) | Personal expense management tool | Python, SQLite |
+| [Task Tracker](https://github.com/Jasbir012/Task-Tracker) | Making productivity feel like a game | Gamification |
+| [Farming RPG](https://github.com/Jasbir012/FarmingRPG) | A small farming game project | Unity, C# |
+| [Portfolio](https://portfolio-owo.netlify.app/) | My personal website | React, Tailwind CSS |
+
+---
+
+## 🎓 Education
+
+**M.Sc. Artificial Intelligence and Cybersecurity**  
+University of Klagenfurt, Austria  
+2026 – Present
+
+**Bachelor of Computer Applications**  
+Chandigarh Group of Colleges, India  
+2022 – 2025
+
+---
+
+## 📊 GitHub Statistics
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=jasbir012&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com?user=jasbir012&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=jasbir012&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
+  <img width="48%" src="https://streak-stats.demolab.com?user=jasbir012&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </p>
 
 <p align="center">
-  <img width="50%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jasbir012&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jasbir012&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+</p>
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jasbir012&theme=tokyo-night&hide_border=true" alt="Contribution Activity"/>
 </p>
 
 ---
 
-### 🧩 Current Focus
-> “Building Python projects and learning automation, scripting and CI/CD.”
+<p align="center">
+  <i>Still learning, still building, still figuring things out.</i>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=jasbir012&color=58A6FF&style=flat-square&label=Profile+Views"/>
+</p>
